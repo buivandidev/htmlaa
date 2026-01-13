@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const email = document.getElementById('email').value;
             const message = document.getElementById('message').value;
 
-            // Display success message
+            // Display success message (in production, consider using a toast notification)
             alert(`Thank you, ${name}! Your message has been received.\n\nEmail: ${email}\nMessage: ${message}`);
             
             // Reset form
